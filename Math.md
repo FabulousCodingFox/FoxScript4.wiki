@@ -1,7 +1,5 @@
 # Math Module
-
 ## Basics
-
 ### +
 - Usage: x:number + y:number -> z:number
 - Returns: The sum of two numbers
