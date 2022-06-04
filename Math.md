@@ -1,5 +1,3 @@
-# Math
-
 ### cos()
 - Usage: cos(x:number)->y:number
 - Returns: the cosine of a given number
