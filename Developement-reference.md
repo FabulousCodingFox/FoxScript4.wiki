@@ -1,7 +1,8 @@
 ## Math
 
 ### cos(x:number)->y:number
-Returns the cosine of a given number
+Usage: cos(x:number)->y:number
+Returns: the cosine of a given number
 
 ### acos(x:number)->y:number
 Returns the arccosine of a given number
