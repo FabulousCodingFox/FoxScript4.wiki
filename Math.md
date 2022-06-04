@@ -1,3 +1,25 @@
+# Math Module
+
+## Basics
+
+### +
+- Usage: x:number + y:number -> z:number
+- Returns: The sum of two numbers
+
+### -
+- Usage: x:number - y:number -> z:number
+- Returns: The difference of two numbers
+
+### *
+- Usage: x:number * y:number -> z:number
+- Returns: The product of two numbers
+
+### /
+- Usage: x:number / y:number -> z:number
+- Returns: The divide of two numbers
+
+## Methods
+
 ### cos()
 - Usage: cos(x:number)->y:number
 - Returns: the cosine of a given number
