@@ -1,11 +1,12 @@
 ## Math
 
-### cos(x:number)->y:number
+### cos()
 - Usage: cos(x:number)->y:number
 - Returns: the cosine of a given number
 
-### acos(x:number)->y:number
-Returns the arccosine of a given number
+### acos()
+- Usage: acos(x:number)->y:number
+- Returns: Returns the arccosine of a given number
 
 ### sin(x:number)->y:number
 Returns the sine of a given number
