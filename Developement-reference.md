@@ -8,34 +8,44 @@
 - Usage: acos(x:number)->y:number
 - Returns: Returns the arccosine of a given number
 
-### sin(x:number)->y:number
-Returns the sine of a given number
+### sin()
+- Usage: sin(x:number)->y:number
+- Returns: Returns the sine of a given number
 
-### asin(x:number)->y:number
-Returns the arcsine of a given number
+### asin()
+- Usage: asin(x:number)->y:number
+- Returns: Returns the arcsine of a given number
 
-### tan(x:number)->y:number
-Returns the tangent of a given number
+### tan()
+- Usage: tan(x:number)->y:number
+- Returns: Returns the tangent of a given number
 
-### atan(x:number)->y:number
-Returns the arctangent of a given number
+### atan()
+- Usage: atan(x:number)->y:number
+- Returns: Returns the arctangent of a given number
 
-### abs(x:number)->y:number
-Returns the absolute value of a given number
+### abs()
+- Usage: abs(x:number)->y:number
+- Returns: Returns the absolute value of a given number
 
-### ceil(x:number)->y:int
-Returns the rounded up number
+### ceil()
+- Usage: ceil(x:number)->y:int
+- Returns: Returns the rounded up number
 
-### floor(x:number)->y:int
-Returns the rounded down number
+### floor()
+- Usage: floor(x:number)->y:int
+- Returns: Returns the rounded down number
 
-### log(x:number)->y:number
-Returns the logarithm of a given number
+### log()
+- Usage: log(x:number)->y:number
+- Returns: Returns the logarithm of a given number
 
-### sqrt(x:number)->y:number
-Returns the square root of a given number
+### sqrt()
+- Usage: sqrt(x:number)->y:number
+- Returns: Returns the square root of a given number
 
-### pow(x:number, y:number)->z:number
-Returns the value of the first number raised to the power of the second number
+### pow()
+- Usage: pow(x:number, y:number)->z:number
+- Returns: Returns the value of the first number raised to the power of the second number
 
 
