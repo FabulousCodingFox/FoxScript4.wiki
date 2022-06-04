@@ -1,4 +1,4 @@
-## Math
+# Math
 
 ### cos()
 - Usage: cos(x:number)->y:number
