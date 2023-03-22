@@ -42,5 +42,14 @@ b *= 1;
 a = a * var2;
 ```
 
+# Inline Functions
+
+```js
+say A
+function {
+   say B
+}
+```
+
 # Loops
 
